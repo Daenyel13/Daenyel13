@@ -85,7 +85,6 @@ AI models, APIs, and self-hosted infrastructure.
 | AI Lead Generation & Qualification V2 | AI-powered business research, lead scoring, and qualification using agentic workflows. | Sales Automation |
 | AI Executive Email Inbox Assistant | AI-powered inbox assistance designed to streamline executive email management. | Executive Productivity |
 | Luna | AI integration, Python, system architecture and orchestration | AI Assistant
-| AI Receipt & Expense Tracker | Automated receipt data extraction and expense recording through Telegram and Google Sheets. | Financial Automation |
 
 Each project demonstrates a practical approach to
 solving business problems through AI, workflow
