@@ -80,19 +80,13 @@ AI models, APIs, and self-hosted infrastructure.
 
 ## 📂 Featured Projects
 
-| Project | Description | Category |
+| Project | Description | Demo |
 | --- | --- | --- |
-| AI Lead Generation & Qualification V2 | AI-powered business research, lead scoring, and qualification using agentic workflows. | Sales Automation |
-| AI Executive Email Inbox Assistant | AI-powered inbox assistance designed to streamline executive email management. | Executive Productivity |
-| Luna | AI integration, Python, system architecture and orchestration | AI Assistant
+| [AI Lead Generation & Qualification V2](https://github.com/Daenyel13/ai-lead-generation-qualification) | AI-powered business research, lead scoring and qualification. | [Watch demo](https://youtu.be/tKVxJWyE1ZI) |
+| [AI Executive Email Inbox Assistant](https://github.com/Daenyel13/ai-executive-inbox-assistant) | Intelligent email classification and executive inbox automation. | [Watch demo](https://youtu.be/wObFQX0nmq0) |
+| [Luna AI Assistant](https://github.com/Daenyel13/luna-ai-assistant) | Technical case study of a private AI assistant and approval-controlled workflow orchestration. | [Watch demo](https://youtu.be/j3o-n6v4zq4) |
 
-Each project demonstrates a practical approach to
-solving business problems through AI, workflow
-automation, and application integration.
-
-Detailed case studies, architecture diagrams,
-and workflow demonstrations will be added to
-the individual project repositories.
+Explore the linked repositories for project documentation, case studies and demonstrations.
 
 ---
 
