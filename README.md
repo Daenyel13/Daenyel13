@@ -82,6 +82,7 @@ AI models, APIs, and self-hosted infrastructure.
 
 | Project | Description | Demo |
 | --- | --- | --- |
+| [AI Cold Email Automation](https://github.com/Daenyel13/ai-cold-email-automation) | Excel-based outreach, AI personalization, human approval and real Gmail delivery. | [Watch demo](https://youtu.be/_9_xalKwaxg) |
 | [AI Lead Generation & Qualification V2](https://github.com/Daenyel13/ai-lead-generation-qualification) | AI-powered business research, lead scoring and qualification. | [Watch demo](https://youtu.be/tKVxJWyE1ZI) |
 | [AI Executive Email Inbox Assistant](https://github.com/Daenyel13/ai-executive-inbox-assistant) | Intelligent email classification and executive inbox automation. | [Watch demo](https://youtu.be/wObFQX0nmq0) |
 | [Luna AI Assistant](https://github.com/Daenyel13/luna-ai-assistant) | Technical case study of a private AI assistant and approval-controlled workflow orchestration. | [Watch demo](https://youtu.be/j3o-n6v4zq4) |
