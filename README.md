@@ -112,6 +112,12 @@ and business automation opportunities.
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
+<a href="mailto:jdcabawatan@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+Work email: [jdcabawatan@gmail.com](mailto:jdcabawatan@gmail.com)
+
 ---
 
 <p align="center">
